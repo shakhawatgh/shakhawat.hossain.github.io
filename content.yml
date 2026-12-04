@@ -1,0 +1,376 @@
+# =====================================================================
+#  CONTENT FILE: edit this file to update the website.
+# ---------------------------------------------------------------------
+#  • Everything you see on the site comes from this one file.
+#  • Edit it on GitHub (open the file, then the pencil icon, then "Commit changes").
+#    The site updates itself about 1 minute later.
+#  • Lines starting with  #  are notes and are ignored.
+#  • Keep the indentation (spaces, never tabs). Each list item starts with "- ".
+#  • If a value contains a colon ( : ) wrap it in quotes: "Like: this".
+#  • Leave a field empty ( "" ) or delete a list and that part of the page
+#    hides itself automatically. Nothing ever shows up blank.
+#  • Icons: any name listed in README.md → "Icon names".
+# =====================================================================
+
+site:
+  title: "Shakhawat Hossain | Forest Ecology & Geospatial Research"
+  description: "Forest ecologist and geospatial researcher from Bangladesh working on forest carbon, biodiversity, nature-based solutions and remote sensing for forest monitoring."
+  last_updated: "December 2026"
+
+# How many items to show before a "Show more" button appears.
+settings:
+  experience_show_first: 6
+  training_show_first: 6
+
+# ---------------------------------------------------------------------
+#  PROFILE (top of the page)
+# ---------------------------------------------------------------------
+profile:
+  name: "Shakhawat Hossain"
+  role: "Forest Ecologist & Geospatial Researcher"
+  position: "Research Consultant"
+  organization: "Center for Environmental and Geographic Information Services (CEGIS)"
+  organization_short: "CEGIS"
+  organization_url: "https://www.cegisbd.com/"
+  unit: "Ecology, Forestry & Biodiversity Division"
+  location: "Dhaka, Bangladesh"
+  photo: "assets/img/profile.jpg"
+  tagline: "From forest plots to satellite pixels: measuring carbon, biodiversity and landscape change to inform restoration and climate action."
+  # A short "About" paragraph. 2 to 3 sentences reads best.
+  bio: >-
+    I am a forestry graduate from the University of Chittagong, working at the
+    interface of field ecology, soil science and Earth observation. My work combines forest
+    inventory, laboratory carbon analysis and remote sensing to understand how forests and
+    green spaces store carbon, sustain biodiversity and regulate climate, and how
+    nature-based solutions can restore them.
+  # Profile links. Leave url empty ("") to hide a link. Add as many as you like.
+  links:
+    - { label: "Email",          icon: "mail",           url: "mailto:shakhawat49cu@gmail.com" }
+    - { label: "LinkedIn",       icon: "linkedin",       url: "https://www.linkedin.com/in/shakhawat--hossain" }
+    - { label: "Google Scholar", icon: "google-scholar", url: "" }
+    - { label: "ResearchGate",   icon: "researchgate",   url: "" }
+    - { label: "ORCID",          icon: "orcid",          url: "" }
+  # Optional: put a PDF of your CV in the repository (e.g. assets/cv.pdf) and write its path here.
+  cv: ""
+
+# Numbers shown under the profile ("at a glance").
+highlights:
+  - { value: "4+",   label: "Years of field research" }
+  - { value: "9",    label: "Research & field roles" }
+  - { value: "6",    label: "Landscapes studied across Bangladesh" }
+  - { value: "3.92", label: "CGPA (out of 4.00), B.Sc. Forestry" }
+
+# ---------------------------------------------------------------------
+#  RESEARCH
+# ---------------------------------------------------------------------
+research:
+  intro: "I study how forests and green landscapes function, from the soil and roots up to the canopy as seen from space, and how that evidence can guide conservation, restoration and climate finance."
+
+  interests:
+    - title: "Forest Ecology & Silviculture"
+      icon: "trees"
+      text: "Stand structure, regeneration and management of tropical and plain-land forests."
+    - title: "Biodiversity Conservation"
+      icon: "bird"
+      text: "Floristic diversity, invasive species and protected-area management."
+    - title: "Forest Carbon & Climate Finance"
+      icon: "hand-coins"
+      text: "Biomass and soil carbon accounting that supports carbon markets and REDD+."
+    - title: "Nature-based Solutions"
+      icon: "sprout"
+      text: "Mangrove and forest landscape restoration for people and climate."
+    - title: "Climate Change Mitigation & Adaptation"
+      icon: "thermometer-sun"
+      text: "Urban heat, greenspace cooling and ecosystem-based adaptation."
+    - title: "Plant–Soil Interactions"
+      icon: "shovel"
+      text: "Litter, soil carbon and microbial processes beneath forest stands."
+    - title: "Remote Sensing & GIS"
+      icon: "satellite"
+      text: "Earth-observation workflows for forest monitoring and land-cover change."
+    - title: "Natural Resource Management"
+      icon: "landmark"
+      text: "Evidence-based forest planning, ecosystem services and livelihoods."
+
+  # The "How I work" infographic.
+  approach:
+    title: "From plot to pixel"
+    subtitle: "An integrated workflow that links ground truth with Earth observation."
+    steps:
+      - { title: "Field inventory",      icon: "ruler",         text: "Plot design, tree & vegetation census" }
+      - { title: "Lab analysis",         icon: "flask-conical", text: "Soil, litter & water carbon and quality" }
+      - { title: "Earth observation",    icon: "satellite",     text: "Landsat & Sentinel processing in GEE" }
+      - { title: "Spatial modelling",    icon: "chart-scatter", text: "Classification, landscape metrics, GWR" }
+      - { title: "Policy & practice",    icon: "landmark",      text: "Reports & plans for decision-makers" }
+
+# ---------------------------------------------------------------------
+#  MANUSCRIPTS UNDER REVIEW
+#  Describe WHAT was studied and HOW, never the results.
+# ---------------------------------------------------------------------
+manuscripts_under_review:
+  - title: "Spatially varying effects of greenspace amount and fragmentation on land surface temperature: A case of a South Asian megacity"
+    authors: "Shakhawat Hossain"          # add co-authors here, e.g. "Shakhawat Hossain, A. B. Author, C. Author"
+    journal: ""                            # optional: journal name (e.g. "Urban Forestry & Urban Greening")
+    status: "Under review"
+    note: "B.Sc. dissertation research · Institute of Forestry and Environmental Sciences, University of Chittagong"
+    what: "Investigates how both the amount and the spatial fragmentation of urban greenspace relate to land surface temperature, and how these relationships vary from place to place across a rapidly urbanising megacity."
+    how:
+      - { step: "Landsat 9 imagery",     detail: "Acquired & pre-processed in Google Earth Engine",   icon: "satellite" }
+      - { step: "Land-cover mapping",    detail: "Random Forest classification",                     icon: "layers" }
+      - { step: "LST retrieval",         detail: "Derived from Landsat 9 thermal infrared bands",      icon: "thermometer-sun" }
+      - { step: "Landscape metrics",     detail: "Greenspace amount & fragmentation (landscapemetrics, R)", icon: "grid-3x3" }
+      - { step: "Spatial regression",    detail: "Geographically Weighted Regression (spgwr) & variance partitioning", icon: "chart-scatter" }
+      - { step: "Cartography",           detail: "Spatial & statistical visualisation in QGIS",         icon: "map" }
+    keywords: ["Urban greenspace", "Landscape fragmentation", "Land surface temperature", "GWR", "Google Earth Engine", "Landsat 9"]
+
+# ---------------------------------------------------------------------
+#  PUBLICATIONS: empty for now, so the block is hidden.
+#  To add one, delete the [] after "publications:" and use this format:
+#
+#  publications:
+#    - title: "Paper title"
+#      authors: "Hossain, S., Author, A. B."
+#      journal: "Journal name"
+#      year: 2027
+#      doi: "10.xxxx/xxxxx"         # or url: "https://..."
+#      type: "Journal article"      # or "Conference", "Book chapter", "Report"
+# ---------------------------------------------------------------------
+publications: []
+
+# ---------------------------------------------------------------------
+#  EXPERIENCE (newest first). "site" links an entry to a pin on the map.
+# ---------------------------------------------------------------------
+experience:
+  - role: "Research Consultant"
+    org: "Center for Environmental and Geographic Information Services (CEGIS)"
+    org_short: "CEGIS"
+    url: "https://www.cegisbd.com/"
+    unit: "Ecology, Forestry & Biodiversity Division"
+    location: "Dhaka"
+    start: "Sep 2026"
+    end: "Present"
+    site: "dhaka"
+    points:
+      - "Design and implement ecological research and train field teams across diverse study areas."
+      - "Communicate evidence to ministries, NGOs and communities; facilitate national conservation & restoration trainings."
+    tags: ["Ecology", "Policy", "Capacity building"]
+
+  - role: "Research Intern"
+    org: "Bangladesh Forest Research Institute (BFRI)"
+    org_short: "BFRI"
+    url: "https://bfri.gov.bd/"
+    location: "Chattogram"
+    start: "Jun 2026"
+    end: "Aug 2026"
+    site: "chattogram"
+    points:
+      - "Led forest inventory & ecosystem-service valuation with i-Tree Eco."
+      - "Soil & litter carbon and soil microbial activity analysis; designed nursery seedling experiments."
+    tags: ["i-Tree Eco", "Soil carbon", "Experimental design"]
+
+  - role: "Research Assistant"
+    org: "Institute of Forestry and Environmental Sciences, University of Chittagong"
+    org_short: "IFESCU"
+    location: "Chattogram"
+    start: "Feb 2026"
+    end: "Jun 2026"
+    site: "kepz"
+    project: "Flora diversity monitoring & carbon assessment, Korean Export Processing Zone (KEPZ)"
+    points:
+      - "Geospatial sampling design, field-team training and inventory data collection."
+      - "Soil, litter & water analysis; carbon-stock and biodiversity assessment."
+    tags: ["Carbon stock", "Biodiversity", "Sampling design"]
+
+  - role: "Research Assistant"
+    org: "Institute of Forestry and Environmental Sciences, University of Chittagong"
+    org_short: "IFESCU"
+    location: "Chattogram"
+    start: "Jun 2025"
+    end: "Nov 2025"
+    project: "B.Sc. dissertation: greenspace and land surface temperature"
+    points:
+      - "Remote-sensing and spatial-modelling research, now a [manuscript under review](#manuscripts)."
+    tags: ["Remote sensing", "GWR"]
+
+  - role: "Nature-based Solutions Facilitator"
+    org: "Center for People and Environ"
+    org_short: "People & Environ"
+    location: "Cox's Bazar"
+    start: "Mar 2024"
+    end: "Aug 2024"
+    site: "coast"
+    project: "Mangrove restoration pre-feasibility assessment, southeastern coast"
+    points:
+      - "Assessed coastal mangrove condition and compiled a regional NbS dataset."
+      - "FGDs & KIIs with local administration and Forest Department; soil & water testing."
+    tags: ["Mangroves", "NbS", "Restoration"]
+
+  - role: "Enumerator"
+    org: "The Energy and Resources Institute (TERI)"
+    org_short: "TERI"
+    location: "Ramgarh–Sitakunda"
+    start: "Nov 2023"
+    end: "Nov 2023"
+    site: "sitakunda"
+    points:
+      - "Field data collection for ecosystem-service valuation of the Ramgarh–Sitakunda Reserved Forests."
+    tags: ["Ecosystem services"]
+
+  - role: "Research Assistant"
+    org: "Institute of Forestry and Environmental Sciences, University of Chittagong"
+    org_short: "IFESCU"
+    location: "Chattogram"
+    start: "May 2023"
+    end: "Sep 2023"
+    site: "chattogram"
+    project: "Urban tree inventory of Chittagong City Corporation (supported by the USFS COMPASS programme)"
+    points:
+      - "Designed sampling, collected inventory data and ran i-Tree Eco; household surveys, FGDs & KIIs."
+    tags: ["Urban forestry", "i-Tree Eco"]
+
+  - role: "Enumerator"
+    org: "Community Development Centre (CODEC)"
+    org_short: "CODEC"
+    location: "Cox's Bazar"
+    start: "Feb 2023"
+    end: "Feb 2023"
+    site: "coxsbazar"
+    points:
+      - "Post-evaluation of a livelihood project across forest-dependent communities, Cox's Bazar South Forest Division."
+    tags: ["Livelihoods", "Social survey"]
+
+  - role: "Enumerator"
+    org: "International Union for Conservation of Nature (IUCN)"
+    org_short: "IUCN"
+    location: "Cox's Bazar"
+    start: "Dec 2022"
+    end: "Dec 2022"
+    site: "coxsbazar"
+    points:
+      - "Household surveys on human–elephant conflict and tracking of elephant movement in forest buffers."
+    tags: ["Wildlife", "Human–wildlife conflict"]
+
+# Pins on the map (approximate). "id" must match "site" above.
+# kind: "base" (where I am based) or "field" (study landscape)
+field_sites:
+  - { id: "dhaka",      name: "Dhaka",                    lat: 23.78, lon: 90.38, kind: "base",  label: "CEGIS · current base" }
+  - { id: "madhupur",   name: "Madhupur Sal Forest",      lat: 24.62, lon: 90.06, kind: "field", label: "Integrated forest management plan" }
+  - { id: "sitakunda",  name: "Ramgarh–Sitakunda",        lat: 22.68, lon: 91.66, kind: "field", label: "Ecosystem-service valuation" }
+  - { id: "chattogram", name: "Chattogram",               lat: 22.40, lon: 91.82, kind: "field", label: "Urban forests, BFRI & campus restoration" }
+  - { id: "kepz",       name: "KEPZ, Anwara",             lat: 22.22, lon: 91.86, kind: "field", label: "Flora diversity & carbon assessment" }
+  - { id: "coast",      name: "Southeastern coast",       lat: 21.78, lon: 91.93, kind: "field", label: "Mangrove restoration (NbS)" }
+  - { id: "coxsbazar",  name: "Cox's Bazar forests",      lat: 21.30, lon: 92.07, kind: "field", label: "Human–elephant conflict & livelihoods" }
+
+# ---------------------------------------------------------------------
+#  LEADERSHIP & OUTREACH
+# ---------------------------------------------------------------------
+leadership:
+  - title: "Team Leader, Natural Forest Management Circle"
+    org: "Integrated Forest Management Plan 2026–2035, Madhupur Sal Forest"
+    period: "2025–2026"
+    icon: "trees"
+    site: "madhupur"
+    text: "Led the plan for one of Bangladesh's most threatened plain-land Sal forests; shared with the Bangladesh Forest Department."
+  - title: "Volunteer, Teijin–IFESCU Miyawaki Forest"
+    org: "University of Chittagong"
+    period: "2023–2025"
+    icon: "sprout"
+    text: "Design, establishment and management of a campus Miyawaki forest."
+  - title: "Team Leader, GreenWave · EcoRevive CU"
+    org: "University of Chittagong"
+    period: "2025"
+    icon: "shrub"
+    text: "Removal of invasive alien plants to support native vegetation recovery."
+  - title: "Project Leader, Building Agency for Youth in Climate Action"
+    org: "YPSA – Young Power in Social Action"
+    period: "2023–2024"
+    icon: "droplets"
+    text: "Waste and water-saving campaign in Chittagong City; ~6,471 litres of daily water wastage avoided."
+  - title: "Assistant General Secretary"
+    org: "Masterda Surja Sen Hall Students' Union, University of Chittagong"
+    period: "2025–present"
+    icon: "users"
+    text: "Elected with the highest number of student votes."
+  - title: "Founder, Enlightened Window"
+    org: "Shahrasti, Chandpur"
+    period: "2020–2021"
+    icon: "lightbulb"
+    text: "Free technical education for rural students during COVID-19."
+
+# ---------------------------------------------------------------------
+#  EDUCATION, TRAINING, AWARDS
+# ---------------------------------------------------------------------
+education:
+  - degree: "B.Sc. (Honours) in Forestry"
+    institution: "Institute of Forestry and Environmental Sciences, University of Chittagong"
+    url: "https://cu.ac.bd/"
+    period: "2020–2023"
+    details:
+      - "CGPA 3.92 / 4.00"
+      - "Dissertation grade: A+"
+    coursework: ["Forest Ecology", "Silviculture", "Forest Mensuration & Inventory", "Remote Sensing & Photogrammetry", "Soil Science", "Biodiversity Conservation", "Watershed Management", "Forest Economics"]
+
+training:
+  - { title: "Forestry & Climate Science Knowledge Exchange Program", provider: "University of New Hampshire" }
+  - { title: "i-Tree Open Academy (Spring 2024)",                      provider: "Davey Resource Group & USDA Forest Service" }
+  - { title: "Urban Tree Inventory Using i-Tree Eco",                  provider: "USFS COMPASS Program" }
+  - { title: "Sustainable Financing of Forest & Landscape Restoration", provider: "FAO eLearning Academy" }
+  - { title: "GIS for Climate Action",                                 provider: "Esri" }
+  - { title: "Ecological Monitoring of the Sundarbans Mangrove Forest", provider: "CEGIS · Bangladesh Forest Department · MoEFCC" }
+  - { title: "GeoSensify 2023: Remote Sensing & GIS",                  provider: "EARTHEN" }
+  - { title: "Disaster Risk Reduction: Bridging Theory and Practice",  provider: "IFESCU, University of Chittagong" }
+  - { title: "Complete Research Training: From Zero to Publication",   provider: "Bangladesh Advanced Research Training Center" }
+  - { title: "Research Methodology",                                   provider: "Chittagong University Scientific Society" }
+  - { title: "Public Policy 101",                                      provider: "Youth for Policy & IID (Muktopaath)" }
+
+awards:
+  - { title: "National Science and Technology (NST) Fellowship", org: "Ministry of Science and Technology, Government of Bangladesh", icon: "award" }
+  - { title: "University Grants Commission Merit Scholarship",    org: "University of Chittagong · outstanding B.Sc. performance",   icon: "graduation-cap" }
+  - { title: "Youth for the Society Award",                      org: "Upazila Administration, Shahrasti, Chandpur",               icon: "heart-handshake" }
+  - { title: "3rd Prize, Regional Math Olympiad",                org: "Lakshmipur Zilla · National Education Week 2018",          icon: "medal" }
+  - { title: "Best Debater",                                     org: "Chandpur Regional Debating Competition",                    icon: "mic" }
+
+# ---------------------------------------------------------------------
+#  METHODS & TOOLS
+# ---------------------------------------------------------------------
+skills:
+  - group: "Remote sensing & GIS"
+    icon: "satellite"
+    items: ["Google Earth Engine", "QGIS", "SNAP", "Google Earth Pro", "LULC classification", "LST retrieval"]
+  - group: "Field ecology"
+    icon: "ruler"
+    items: ["Plot & sampling design", "Forest inventory", "Vegetation survey", "i-Tree Eco", "Open Foris", "KoboCollect", "SW Maps"]
+  - group: "Laboratory"
+    icon: "flask-conical"
+    items: ["Soil carbon", "Litter carbon", "Soil microbial activity", "Water quality"]
+  - group: "Data & modelling"
+    icon: "chart-scatter"
+    items: ["R (landscapemetrics, spgwr)", "GWR", "Random Forest", "SPSS", "jamovi", "Excel", "JavaScript (GEE)"]
+  - group: "Social research"
+    icon: "users"
+    items: ["Household surveys", "FGD", "KII", "Stakeholder engagement"]
+  - group: "Research workflow"
+    icon: "book-open"
+    items: ["Zotero", "Mendeley", "Technical reporting", "MS Office"]
+
+languages:
+  - { name: "Bengali", level: "Native" }
+  - { name: "English", level: "Professional (CEFR C1 writing · B2 overall)" }
+
+# ---------------------------------------------------------------------
+#  OPTIONAL SECTIONS: empty, so hidden. Fill them in whenever you like.
+#
+#  news:                         # appears as "News" under the profile
+#    - { date: "Jan 2027", text: "Paper accepted in ...", url: "" }
+#
+#  gallery:                      # appears as "From the field" photo strip
+#    - { image: "assets/img/gallery/mangrove.jpg", caption: "Mangrove survey, Cox's Bazar" }
+#    (upload photos to assets/img/gallery/ first)
+# ---------------------------------------------------------------------
+news: []
+gallery: []
+
+contact:
+  heading: "Let’s work together"
+  text: "Open to research collaborations, graduate research opportunities and consultancy in forest ecology, carbon assessment and geospatial analysis."
+  email: "shakhawat49cu@gmail.com"
